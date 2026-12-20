@@ -12,7 +12,7 @@
 /*    and repeat launches skip the big download                        */
 /*                                                                     */
 /*  Cache versioning: bump VERSION to invalidate every cache on the    */
-/*    next activate (old-prefixed caches are deleted automatically).     */
+/*  next activate (old-prefixed caches are deleted automatically).     */
 /* ------------------------------------------------------------------ */
 
 const VERSION = "q3-v1";
