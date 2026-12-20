@@ -39,7 +39,8 @@ video import).
 
 ```bash
 npm run build:static   # STATIC_EXPORT=1 next build  → out/
-npm run cap:sync       # copy out/ into android/ + refresh Capacitor confignpm run build:android  # both of the above in one command
+npm run cap:sync       # copy out/ into android/ + refresh Capacitor config
+npm run build:android  # both of the above in one command
 ```
 
 ---
