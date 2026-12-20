@@ -9,9 +9,9 @@ import type { CapacitorConfig } from "@capacitor/cli";
 /*  • androidScheme "https" → the WebView origin is https://localhost, */
 /*    a SECURE CONTEXT, so getUserMedia (passthrough camera + hand     */
 /*    tracking) works exactly like on the deployed site                */
-/*  • CAMERA permission in AndroidManifest.xml (added in the native     */
+/*  • CAMERA permission in AndroidManifest.xml (added in the native    */
 /*    project) — Capacitor's BridgeWebChromeClient forwards the        */
-/*    WebView permission request to the Android runtime permission      */
+/*    WebView permission request to the Android runtime permission     */
 /*    dialog automatically                                            */
 /*  • sensorLandscape + immersive sticky + keep-screen-on for         */
 /*    Cardboard viewer use (wired in MainActivity / styles)            */
